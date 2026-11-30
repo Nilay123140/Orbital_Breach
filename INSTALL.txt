@@ -1,0 +1,21 @@
+ORBITAL BREACH — INSTALLABLE WEBSITE APP (PWA)
+
+WHAT THIS DOES
+This package makes the game installable from Chrome or Microsoft Edge. It does not create an EXE.
+
+PUBLISH IT (NO CMD / NO NPM)
+1. Extract this ZIP file.
+2. Open https://app.netlify.com/drop in Chrome or Edge.
+3. Drag the extracted folder named OrbitalBreach-PWA onto the Netlify Drop page.
+   If the page asks for a folder, choose the folder that contains index.html, manifest.webmanifest, and sw.js.
+4. Wait for deployment. Netlify will give you a public HTTPS website address.
+5. Open that address in Microsoft Edge or Google Chrome on your Windows PC.
+6. In Edge: click the Install icon in the address bar, or open ⋯ > Apps > Install this site as an app.
+   In Chrome: click the Install icon in the address bar, or open ⋮ > Cast, save, and share > Install page as app.
+7. Confirm Install. Orbital Breach will appear as an app in Windows Start Menu; you can pin it to the taskbar or create a desktop shortcut.
+
+IMPORTANT
+- The game must be hosted on HTTPS for browser installation. Opening index.html directly from your PC will not enable PWA installation.
+- The game uses Three.js from its existing CDN link, so the first load needs an internet connection. The service worker attempts to cache the game and the Three.js script after they are loaded.
+- Keep the whole folder structure intact when uploading.
+- If you update the game later, upload the updated folder again.
